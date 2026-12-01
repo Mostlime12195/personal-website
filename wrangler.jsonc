@@ -6,8 +6,5 @@
   },
   "assets": {
     "directory": "_site"
-  },
-  "routes": [
-    { "pattern": "mostli.me", "custom_domain": true }
-  ]
+  }
 }
