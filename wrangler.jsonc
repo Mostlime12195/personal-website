@@ -1,0 +1,10 @@
+{
+  "name": "personal-website",
+  "compatibility_date": "2026-11-29",
+  "build": {
+    "command": "JEKYLL_ENV=production bundle exec jekyll build"
+  },
+  "assets": {
+    "directory": "_site"
+  }
+}
