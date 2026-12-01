@@ -4,6 +4,11 @@ author:
   name: Karo (Mostlime)
 permalink: /blog/:title/
 
+exclude:
+  - functions
+  - wrangler.jsonc
+  - README.md
+
 plugins:
   - jekyll-feed
   - jekyll-optional-front-matter
